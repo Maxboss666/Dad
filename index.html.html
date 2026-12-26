@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Для папы — с днём рождения!</title>
+<style>
+:root{--gold:#f3cf83;--cream:#fff5df;--muted:#e4d8c0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#fff;background:radial-gradient(circle at 50% 35%,#294b68 0,#10263d 48%,#07111f 100%)}
+#stars,.lights{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.5)}}
+.light{position:absolute;bottom:-50px;color:#f3cf83;opacity:.55;animation:floatUp linear forwards;text-shadow:0 0 15px #f3cf83}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:2;min-height:100vh;display:grid;place-items:center;padding:24px}
+.slide{display:none;width:min(760px,94vw);min-height:min(610px,82vh);padding:clamp(28px,6vw,64px);border:1px solid #f3cf8366;border-radius:28px;background:linear-gradient(145deg,#193a56dd,#0b1929f2);box-shadow:0 0 55px #e6b95b22,inset 0 0 35px #f3cf8314;text-align:center;position:relative;overflow:hidden}
+.slide.active{display:flex;flex-direction:column;justify-content:center;align-items:center;animation:appear .75s cubic-bezier(.2,.8,.2,1)}
+@keyframes appear{from{opacity:0;transform:translateY(25px) scale(.96);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.04;margin:10px 0 20px;color:var(--gold);text-shadow:0 0 14px #dcae55,0 0 35px #a8792b;animation:glow 2.4s infinite alternate}
+@keyframes glow{to{text-shadow:0 0 22px #ffe2a1,0 0 55px #b88a3d}}
+h2{font-size:clamp(2rem,6vw,3.3rem);color:#f7d99d;margin:8px 0 22px}
+p{font-size:clamp(1.12rem,3vw,1.5rem);line-height:1.6;margin:10px auto;max-width:620px}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;color:#e8c77e;font:600 .75rem Arial,sans-serif}
+.symbol{font-size:clamp(4rem,13vw,7rem);filter:drop-shadow(0 0 18px #e4bd70);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px) rotate(3deg)}}
+.beat{animation:beat 1.3s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(1)}}
+.spark{color:#f7d99d}
+.signature{margin-top:24px;color:#e8c77e;font-style:italic;font-size:1.35rem}
+.controls{position:fixed;z-index:5;bottom:22px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px}
+.controls button{border:1px solid #f3cf8388;background:#9c773b66;color:white;padding:13px 22px;border-radius:30px;font-size:1rem;cursor:pointer;backdrop-filter:blur(8px);transition:.2s}
+.controls button:hover{background:#9e783d;transform:translateY(-2px)}
+#counter{font:13px Arial;color:#f7d99d;min-width:45px;text-align:center}
+.dots{position:fixed;top:18px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:5}
+.dot{width:7px;height:7px;border-radius:50%;background:#ffffff44}.dot.on{background:#f3cf83;box-shadow:0 0 10px #f3cf83}
+@media(max-height:650px){.slide{min-height:72vh;padding:22px}.controls{bottom:8px}p{line-height:1.35}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div class="lights" id="lights"></div><div class="dots" id="dots"></div>
+<main>
+<section class="slide active"><div class="eyebrow">с любовью и благодарностью</div><div class="symbol beat">🎂</div><h1>С днём рождения,<br>папа!</h1><p>Сегодня особенный день — день человека, которого мы очень любим и ценим.</p><div class="signature">нажми «Далее» ✨</div></section>
+<section class="slide"><div class="eyebrow">глава первая</div><div class="symbol">⭐</div><h2>Ты — наша опора</h2><p>Спасибо, что всегда стараешься помочь, поддержать и найти нужные слова. Рядом с тобой чувствуешь уверенность, а любые трудности кажутся преодолимыми.</p><p class="spark">Мы очень ценим всё, что ты для нас делаешь.</p></section>
+<section class="slide"><div class="eyebrow">глава вторая</div><h2>Спасибо тебе, папа</h2><p>За заботу, терпение, доброту, советы и за все моменты, когда ты был рядом.</p><p>За твой труд, чувство юмора и за то, что учишь нас быть сильнее и не сдаваться.</p><div class="symbol">🤍</div></section>
+<section class="slide"><div class="eyebrow">глава третья</div><div class="symbol">🥂</div><h2>От всего сердца желаем…</h2><p>Крепкого здоровья, сил, спокойствия и побольше счастливых дней. Пусть работа приносит достойные результаты, мечты постепенно сбываются, а каждый день находит повод порадовать тебя.</p><p>Пусть рядом всегда будут близкие люди и хорошее настроение.</p></section>
+<section class="slide"><div class="eyebrow">и самое главное</div><div class="symbol beat">❤️</div><h1>С днём рождения,<br>любимый папа!</h1><p>Оставайся таким же надёжным, мудрым и замечательным человеком. Пусть впереди будет много радостных событий, тепла и поводов гордиться собой.</p><div class="signature">Мы тебя очень любим! ❤️</div></section>
+</main>
+<div class="controls"><button id="prev" aria-label="Предыдущая страница">← Назад</button><span id="counter">1 / 5</span><button id="next">Далее →</button></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots');let current=0;
+slides.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' on':'');dots.appendChild(d)});
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===current));document.getElementById('counter').textContent=`${current+1} / ${slides.length}`;document.getElementById('prev').style.visibility=current===0?'hidden':'visible';document.getElementById('next').textContent=current===slides.length-1?'Сначала ↻':'Далее →'}
+document.getElementById('prev').onclick=()=>show(current-1);
+document.getElementById('next').onclick=()=>show(current===slides.length-1?0:current+1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+const stars=document.getElementById('stars');for(let i=0;i<65;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s)}
+function light(){const h=document.createElement('span');h.className='light';h.textContent=['✦','✧','★'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*25)+'px';h.style.animationDuration=(6+Math.random()*6)+'s';document.getElementById('lights').appendChild(h);setTimeout(()=>h.remove(),12500)}
+setInterval(light,550);show(0);
+</script>
+</body></html>
